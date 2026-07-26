@@ -1,10 +1,10 @@
 <div align="center">
 
-![](https://komarev.com/ghpvc/?username=doctking&color=edff21&label=!vr46.com!&style=plastic&base=0)
+![](https://komarev.com/ghpvc/?username=doctking&color=b62d16&label=stars&style=plastic&base=0)
 
 
 [atabook](https://trophae.atabook.org/)
 
-<sub><img width="736" height="413" alt="#2018StartsNow___" src="https://github.com/user-attachments/assets/e9ccdb32-e15f-4363-bb5e-84bf6d2aae26" />
+<sub><a href="https://iimg.su/i/G7iNf4"><img src="https://s6.iimage.su/s/26/gG7iNf4xUAkfwqzZJW7zqeNozRiJmMOqpPy54dvEF.jpg"></a>
 
-<img src="https://readme-typing-svg.herokuapp.com/?font=IBM+Plex+Mono&size=18&duration=3500&color=edff21&center=true&vCenter=true&width=600&lines=You+don't+win+by+being+perfect.;You+win+by+being+better+than+your+competition" />
+<img src="https://readme-typing-svg.herokuapp.com/?font=IBM+Plex+Mono&size=18&duration=2100&color=b62d16&center=true&vCenter=true&width=600&lines=You+don't+know+my+brain;The+way+you+know+my+name;You+don't+know+my+heart;The+way+you+know+my+face.;You+don't+know+what+I've+done;I'm+wanted+and+on+the+run;I'm+wanted+and+on+the+run;So+I'm+takin'+this+moment+to+live+in+the+future." />
